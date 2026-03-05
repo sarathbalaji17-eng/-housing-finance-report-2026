@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Housing Finance Industry — Comprehensive Report 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root {
+  --ink:#0b1120;--ink-80:#1c2640;--ink-60:#3a4560;--ink-40:#646d82;--ink-20:#a0a7b8;
+  --paper:#faf9f7;--paper-warm:#f5f3ef;--cool:#f0f2f5;
+  --navy:#0a2463;--navy-light:#1e3a7a;
+  --gold:#b8860b;--gold-light:#d4a843;--gold-pale:#fdf4dc;--gold-bg:rgba(184,134,11,.06);
+  --teal:#0d7377;--teal-light:#11999e;--teal-pale:#e0f5f5;
+  --red:#c0392b;--red-pale:#fdecea;
+  --green:#1a7a4c;--green-pale:#e8f5e9;
+  --blue:#1565c0;--blue-pale:#e3f2fd;
+  --border:#d8d5cf;--border-light:#eae8e3;
+  --shadow:0 2px 20px rgba(11,17,32,.08);
+}
+@page{size:A4;margin:0}
+@media print{
+  body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{page-break-after:always;page-break-inside:avoid;box-shadow:none!important;margin:0!important}
+  .page:last-child{page-break-after:auto}
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Outfit',sans-serif;background:#ddd;color:var(--ink);line-height:1.68;font-size:9.5pt}
+.page{width:210mm;min-height:297mm;margin:16px auto;background:var(--paper);box-shadow:var(--shadow);position:relative;overflow:hidden}
+
+/* === COVER === */
+.cover{min-height:297mm;background:var(--navy);color:#fff;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.cover::before{content:'';position:absolute;top:-120px;right:-120px;width:500px;height:500px;border:1px solid rgba(184,134,11,.15);border-radius:50%}
+.cover::after{content:'';position:absolute;bottom:-80px;left:-80px;width:350px;height:350px;border:1px solid rgba(184,134,11,.1);border-radius:50%}
+.cover-top{padding:40px 50px 0;display:flex;justify-content:space-between;align-items:flex-start;position:relative;z-index:1}
+.cover-badge{font-family:'IBM Plex Mono',monospace;font-size:7pt;letter-spacing:4px;text-transform:uppercase;color:var(--gold-light);border:1px solid var(--gold);padding:5px 14px}
+.cover-date{font-family:'IBM Plex Mono',monospace;font-size:7.5pt;color:rgba(255,255,255,.4);letter-spacing:1px}
+.cover-body{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 50px;position:relative;z-index:1}
+.cover-body h1{font-family:'Cormorant Garamond',serif;font-size:42pt;font-weight:600;line-height:1.08;margin-bottom:16px}
+.cover-body h1 em{font-style:italic;color:var(--gold-light)}
+.cover-tagline{font-size:11pt;font-weight:300;color:rgba(255,255,255,.55);max-width:70%;line-height:1.8;margin-bottom:30px}
+.cover-kpis{display:flex;gap:36px}
+.cover-kpi{border-left:2px solid var(--gold);padding-left:16px}
+.cover-kpi .v{font-family:'Cormorant Garamond',serif;font-size:28pt;font-weight:700;color:var(--gold-light)}
+.cover-kpi .l{font-family:'IBM Plex Mono',monospace;font-size:6.5pt;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.35);margin-top:2px}
+.cover-foot{padding:28px 50px;border-top:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
+.cover-foot span{font-family:'IBM Plex Mono',monospace;font-size:6.5pt;letter-spacing:2px;color:rgba(255,255,255,.25);text-transform:uppercase}
+.gold-line{width:50px;height:1px;background:var(--gold)}
+
+/* === INNER PAGE === */
+.inner{padding:40px 50px 60px;min-height:297mm;position:relative}
+.ph{display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;margin-bottom:24px;border-bottom:2px solid var(--ink)}
+.ph .sl{font-family:'IBM Plex Mono',monospace;font-size:6.5pt;letter-spacing:3.5px;text-transform:uppercase;color:var(--ink-40)}
+.ph .pn{font-family:'IBM Plex Mono',monospace;font-size:7.5pt;color:var(--ink-40)}
+.pf{position:absolute;bottom:18px;left:50px;right:50px;display:flex;justify-content:space-between;font-size:6pt;color:var(--ink-20);border-top:1px solid var(--border-light);padding-top:6px}
+
+h2{font-family:'Cormorant Garamond',serif;font-size:24pt;font-weight:600;line-height:1.15;margin-bottom:4px}
+h2 .ac{color:var(--navy)}
+h2 .gd{color:var(--gold)}
+h3{font-family:'Cormorant Garamond',serif;font-size:15pt;font-weight:600;margin:20px 0 8px;color:var(--ink-80)}
+h4{font-family:'Outfit',sans-serif;font-size:10pt;font-weight:700;margin:14px 0 6px;color:var(--ink-80)}
+.si{font-size:9.5pt;color:var(--ink-40);font-weight:300;line-height:1.75;margin-bottom:18px;max-width:92%}
+p{margin-bottom:9px;font-size:9pt;line-height:1.72}
+.small{font-size:8pt;color:var(--ink-40);line-height:1.6}
+
+/* KPI */
+.kpi-row{display:grid;gap:12px;margin:16px 0}
+.kpi-row.c3{grid-template-columns:repeat(3,1fr)}
+.kpi-row.c4{grid-template-columns:repeat(4,1fr)}
+.kpi-row.c2{grid-template-columns:repeat(2,1fr)}
+.kpi{background:var(--paper-warm);border:1px solid var(--border);border-radius:8px;padding:16px 18px;position:relative}
+.kpi .ic{font-size:15pt;margin-bottom:4px}
+.kpi .vl{font-family:'Cormorant Garamond',serif;font-size:24pt;font-weight:700;color:var(--ink)}
+.kpi .lb{font-family:'IBM Plex Mono',monospace;font-size:6.5pt;text-transform:uppercase;letter-spacing:1.8px;color:var(--ink-40);margin-top:2px}
+.kpi .dt{position:absolute;top:12px;right:14px;font-family:'IBM Plex Mono',monospace;font-size:7pt;padding:2px 7px;border-radius:3px}
+.dt.up{background:var(--green-pale);color:var(--green)}
+.dt.dn{background:var(--red-pale);color:var(--red)}
+.dt.nt{background:var(--cool);color:var(--ink-40)}
+
+/* Chart */
+.cht{background:#fff;border:1px solid var(--border);border-radius:8px;padding:18px 20px;margin:14px 0}
+.cht-t{font-weight:700;font-size:9.5pt;color:var(--ink);margin-bottom:2px}
+.cht-s{font-size:7pt;color:var(--ink-40);margin-bottom:12px}
+.cht-w{position:relative}
+.cht-w canvas{max-width:100%}
+
+/* Table */
+.tb{width:100%;border-collapse:collapse;margin:12px 0;font-size:8pt}
+.tb thead th{background:var(--navy);color:#fff;padding:9px 12px;text-align:left;font-weight:600;font-size:7pt;text-transform:uppercase;letter-spacing:1.2px}
+.tb thead th:first-child{border-radius:5px 0 0 0}
+.tb thead th:last-child{border-radius:0 5px 0 0}
+.tb td{padding:8px 12px;border-bottom:1px solid var(--border-light)}
+.tb tr:nth-child(even){background:var(--paper-warm)}
+.tb .mn{font-family:'IBM Plex Mono',monospace;font-weight:500}
+
+/* Insight */
+.ins{background:linear-gradient(135deg,var(--navy),var(--navy-light));color:#fff;border-radius:8px;padding:20px 24px;margin:16px 0;position:relative}
+.ins::before{content:'KEY INSIGHT';font-family:'IBM Plex Mono',monospace;font-size:6pt;letter-spacing:3.5px;color:var(--gold-light);display:block;margin-bottom:6px}
+.ins p{color:rgba(255,255,255,.85);margin:0;font-size:9pt;line-height:1.72}
+.ins strong{color:var(--gold-light)}
+.ins.teal{background:linear-gradient(135deg,#064e50,var(--teal))}
+.ins.dark{background:var(--ink)}
+
+/* Callout */
+.co{display:flex;gap:12px;border-radius:7px;padding:14px 18px;margin:14px 0;border:1px solid}
+.co.warn{background:#fffbeb;border-color:#fde68a}.co.warn p{color:#92400e}
+.co.danger{background:var(--red-pale);border-color:#f5c6cb}.co.danger p{color:var(--red)}
+.co.info{background:var(--blue-pale);border-color:#90caf9}.co.info p{color:#0d47a1}
+.co.success{background:var(--green-pale);border-color:#a5d6a7}.co.success p{color:var(--green)}
+.co .ci{font-size:16pt;flex-shrink:0}
+.co p{font-size:8.5pt;margin:0;line-height:1.65}
+
+/* Layout */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin:14px 0}
+.g23{display:grid;grid-template-columns:2fr 3fr;gap:16px;margin:14px 0}
+.g32{display:grid;grid-template-columns:3fr 2fr;gap:16px;margin:14px 0}
+
+/* Comparison */
+.cmp{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--border);border-radius:8px;overflow:hidden;margin:14px 0}
+.cmp-c{padding:18px 20px}
+.cmp-c:first-child{border-right:1px solid var(--border)}
+.cmp-c h4{font-family:'IBM Plex Mono',monospace;font-size:7.5pt;text-transform:uppercase;letter-spacing:2.5px;margin:0 0 10px}
+.cmp-c.navy h4{color:var(--navy)}.cmp-c.teal h4{color:var(--teal)}.cmp-c.gold h4{color:var(--gold)}
+.cmp-i{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed var(--border-light);font-size:8pt}
+.cmp-i:last-child{border:none}
+
+/* Bar Metric */
+.bm{margin:8px 0}
+.bm-h{display:flex;justify-content:space-between;margin-bottom:3px;font-size:8pt}
+.bm-l{font-weight:600}.bm-v{font-family:'IBM Plex Mono',monospace;font-weight:500}
+.bm-t{width:100%;height:7px;background:var(--cool);border-radius:4px;overflow:hidden}
+.bm-f{height:100%;border-radius:4px}
+
+/* Timeline */
+.tl{position:relative;margin:16px 0;padding-left:26px}
+.tl::before{content:'';position:absolute;left:7px;top:0;bottom:0;width:2px;background:var(--border)}
+.tl-i{position:relative;margin-bottom:16px}
+.tl-i::before{content:'';position:absolute;left:-23px;top:4px;width:10px;height:10px;border-radius:50%;background:var(--navy);border:2px solid #fff;box-shadow:0 0 0 2px var(--navy)}
+.tl-y{font-family:'IBM Plex Mono',monospace;font-size:7pt;color:var(--navy);letter-spacing:1.5px;margin-bottom:1px}
+.tl-t{font-size:8.5pt}
+
+/* Risk Meter */
+.rm{display:flex;gap:3px;align-items:center}
+.rm-b{width:16px;height:9px;border-radius:2px;background:var(--cool)}
+.rm-b.f.lo{background:#22c55e}.rm-b.f.md{background:#f59e0b}.rm-b.f.hi{background:#ef4444}
+
+/* Legend */
+.leg{display:flex;flex-direction:column;gap:6px}
+.leg-i{display:flex;align-items:center;gap:7px;font-size:8pt}
+.leg-d{width:9px;height:9px;border-radius:2px;flex-shrink:0}
+
+/* Waterfall */
+.wf{margin:6px 0}
+.wf-i{display:flex;align-items:center;gap:10px;margin:6px 0}
+.wf-l{width:110px;font-size:8pt;font-weight:500;text-align:right;flex-shrink:0}
+.wf-t{flex:1;height:22px;background:var(--cool);border-radius:3px;overflow:hidden}
+.wf-b{height:100%;border-radius:3px;display:flex;align-items:center;padding:0 8px;font-family:'IBM Plex Mono',monospace;font-size:7.5pt;color:#fff;font-weight:500}
+
+/* Stat Block */
+.stat-block{background:var(--paper-warm);border:1px solid var(--border);border-radius:8px;padding:16px 20px}
+.stat-block .sb-title{font-family:'IBM Plex Mono',monospace;font-size:6.5pt;letter-spacing:2.5px;text-transform:uppercase;color:var(--ink-40);margin-bottom:10px}
+
+/* Quote */
+.pullquote{border-left:3px solid var(--gold);padding:14px 20px;margin:16px 0;background:var(--gold-bg);border-radius:0 6px 6px 0}
+.pullquote p{font-family:'Cormorant Garamond',serif;font-size:12pt;font-style:italic;color:var(--ink-80);margin:0;line-height:1.6}
+.pullquote .attr{font-family:'IBM Plex Mono',monospace;font-size:7pt;color:var(--ink-40);margin-top:6px;font-style:normal}
+
+/* Pill tags */
+.pill{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:6.5pt;padding:2px 8px;border-radius:3px;letter-spacing:1px;text-transform:uppercase;margin:2px 3px 2px 0}
+.pill.navy{background:var(--navy);color:#fff}
+.pill.gold{background:var(--gold);color:#fff}
+.pill.teal{background:var(--teal);color:#fff}
+.pill.red{background:var(--red);color:#fff}
+.pill.outline{background:transparent;border:1px solid var(--border);color:var(--ink-40)}
+
+/* Numbered box */
+.nbox{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.nb{border:1px solid var(--border);border-radius:8px;padding:18px 20px;position:relative;overflow:hidden}
+.nb::before{content:attr(data-num);position:absolute;top:10px;right:14px;font-family:'Cormorant Garamond',serif;font-size:36pt;font-weight:700;color:rgba(10,36,99,.06)}
+.nb .nb-tag{font-family:'IBM Plex Mono',monospace;font-size:6pt;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:6px}
+.nb .nb-title{font-family:'Cormorant Garamond',serif;font-size:13pt;font-weight:600;margin-bottom:6px}
+.nb p{font-size:8pt;color:var(--ink-60)}
+
+/* Divider */
+.divider{height:1px;background:var(--border);margin:18px 0}
+.divider.gold{background:var(--gold);opacity:.3}
+
+/* Flow diagram */
+.flow{display:flex;align-items:center;gap:0;margin:14px 0;flex-wrap:wrap}
+.flow-box{background:var(--paper-warm);border:1px solid var(--border);border-radius:6px;padding:10px 14px;font-size:8pt;text-align:center;min-width:90px}
+.flow-box.highlight{background:var(--navy);color:#fff;border-color:var(--navy)}
+.flow-arrow{font-size:14pt;color:var(--ink-20);padding:0 6px}
+
+/* Section page */
+.section-page{min-height:297mm;background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:60px;position:relative}
+.section-page::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:300px;height:300px;border:1px solid rgba(184,134,11,.1);border-radius:50%}
+.section-page .sp-num{font-family:'IBM Plex Mono',monospace;font-size:8pt;letter-spacing:5px;text-transform:uppercase;color:var(--gold-light);margin-bottom:16px}
+.section-page h2{font-family:'Cormorant Garamond',serif;font-size:32pt;color:#fff;margin-bottom:12px}
+.section-page .sp-desc{font-size:10pt;font-weight:300;color:rgba(255,255,255,.5);max-width:60%;line-height:1.7}
+
+/* Mini card grid */
+.mcg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.mc{background:#fff;border:1px solid var(--border);border-radius:6px;padding:12px 14px;text-align:center}
+.mc .mc-v{font-family:'Cormorant Garamond',serif;font-size:18pt;font-weight:700}
+.mc .mc-l{font-size:7pt;color:var(--ink-40);margin-top:2px}
+
+/* Process steps */
+.steps{display:flex;gap:0;margin:14px 0}
+.step{flex:1;padding:14px 16px;border:1px solid var(--border);position:relative;background:var(--paper-warm)}
+.step:first-child{border-radius:6px 0 0 6px}
+.step:last-child{border-radius:0 6px 6px 0}
+.step .s-num{font-family:'IBM Plex Mono',monospace;font-size:7pt;color:var(--gold);letter-spacing:2px;margin-bottom:4px}
+.step .s-title{font-weight:700;font-size:8.5pt;margin-bottom:3px}
+.step .s-desc{font-size:7.5pt;color:var(--ink-40);line-height:1.5}
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1: COVER ==================== -->
+<div class="page cover">
+  <div class="cover-top">
+    <div class="cover-badge">Institutional Research Report</div>
+    <div class="cover-date">March 2026 Edition &bull; Version 2.0</div>
+  </div>
+  <div class="cover-body">
+    <h1>Indian Housing<br>Finance <em>Industry</em></h1>
+    <p class="cover-tagline">Institutionalization, Resilience & Transformation — A comprehensive 360-degree analysis of macroeconomic dynamics, competitive architectures, regulatory evolution, capital market innovation, ESG integration, digital transformation and strategic imperatives reshaping the sector.</p>
+    <div class="cover-kpis">
+      <div class="cover-kpi"><div class="v">₹35.6L Cr</div><div class="l">Outstanding Housing Loans</div></div>
+      <div class="cover-kpi"><div class="v">5.25%</div><div class="l">RBI Repo Rate (Feb 2026)</div></div>
+      <div class="cover-kpi"><div class="v">2.1%</div><div class="l">SCB GNPA (Multi-Decade Low)</div></div>
+      <div class="cover-kpi"><div class="v">95M</div><div class="l">Housing Unit Deficit</div></div>
+    </div>
+  </div>
+  <div class="cover-foot">
+    <span>Confidential &bull; For Institutional Use Only</span>
+    <div class="gold-line"></div>
+    <span>20+ Pages &bull; 15 Charts &bull; 30+ Data Tables</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 2: TABLE OF CONTENTS ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Contents</span><span class="pn">02</span></div>
+  <h2>Table of <span class="gd">Contents</span></h2>
+  <p class="si">A structured guide to navigating this comprehensive analysis of the Indian housing finance ecosystem.</p>
+
+  <table class="tb" style="margin-top:20px;">
+    <thead><tr><th style="width:50px">Page</th><th>Section</th><th>Key Topics</th></tr></thead>
+    <tbody>
+      <tr><td class="mn">03</td><td style="font-weight:600">Section I: Macroeconomic Foundations</td><td>GDP growth, repo rates, systemic stability</td></tr>
+      <tr><td class="mn">04</td><td style="font-weight:600">Macroeconomic Deep Dive</td><td>Financial sector assets, Basel III, FSAP assessment</td></tr>
+      <tr><td class="mn">05</td><td style="font-weight:600">Section II: Market Sizing & Dynamics</td><td>IHL outstanding, disbursements, housing deficit</td></tr>
+      <tr><td class="mn">06</td><td style="font-weight:600">Competitive Architecture</td><td>PSB vs PVB vs HFC market shares, cost structures</td></tr>
+      <tr><td class="mn">07</td><td style="font-weight:600">HFC Strategic Pivot</td><td>LAP growth, developer finance, NIM preservation</td></tr>
+      <tr><td class="mn">08</td><td style="font-weight:600">Section III: Asset Quality & Risk</td><td>GNPA trends, credit costs, comparative matrix</td></tr>
+      <tr><td class="mn">09</td><td style="font-weight:600">Risk Deep Dive</td><td>Seasoning risk, product risk profiles, LGD analysis</td></tr>
+      <tr><td class="mn">10</td><td style="font-weight:600">Section IV: Capital Markets</td><td>Bond issuances, funding mix evolution</td></tr>
+      <tr><td class="mn">11</td><td style="font-weight:600">Securitization Renaissance</td><td>DA vs PTC, RMBS development, RDCL launch</td></tr>
+      <tr><td class="mn">12</td><td style="font-weight:600">Section V: Regulatory Overhaul</td><td>Co-lending 2025 directives, risk retention</td></tr>
+      <tr><td class="mn">13</td><td style="font-weight:600">Regulatory Impact Analysis</td><td>CLM elimination, DLG framework, compliance costs</td></tr>
+      <tr><td class="mn">14</td><td style="font-weight:600">Section VI: Sovereign Fiscal Policy</td><td>PMAY-U 2.0, budget allocations, subsidy mechanics</td></tr>
+      <tr><td class="mn">15</td><td style="font-weight:600">Fiscal Execution & Tax Architecture</td><td>Utilization gaps, Sec 24(b), New Tax Regime impact</td></tr>
+      <tr><td class="mn">16</td><td style="font-weight:600">Section VII: ESG & Sustainable Finance</td><td>SUNREF, ADB conditionalities, BRSR reporting</td></tr>
+      <tr><td class="mn">17</td><td style="font-weight:600">Green Finance Deep Dive</td><td>ISSB gaps, climate risk, multilateral capital</td></tr>
+      <tr><td class="mn">18</td><td style="font-weight:600">Section VIII: Digital & PropTech</td><td>AVMs, phygital model, blockchain outlook</td></tr>
+      <tr><td class="mn">19</td><td style="font-weight:600">Real Estate Institutionalization</td><td>REITs, IPOs, SWAMIH, RERA impact</td></tr>
+      <tr><td class="mn">20</td><td style="font-weight:600">Section IX: Strategic Imperatives</td><td>Four structural imperatives for the sector</td></tr>
+      <tr><td class="mn">21</td><td style="font-weight:600">Final Outlook & Projections</td><td>Growth trajectory, risk matrix, conclusion</td></tr>
+    </tbody>
+  </table>
+
+  <div class="pullquote" style="margin-top:20px;">
+    <p>The era of regulatory arbitrage has definitively ended. The sector now operates within a highly formalized, well-capitalized, and stringently regulated paradigm.</p>
+    <div class="attr">— Report Thesis Statement</div>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 02</span></div>
+</div>
+
+<!-- ==================== PAGE 3: MACRO FOUNDATIONS ==================== -->
+<div class="page section-page">
+  <div class="sp-num">Section I</div>
+  <h2>Macroeconomic Foundations<br>& Systemic Stability</h2>
+  <p class="sp-desc">Analyzing the monetary, fiscal, and structural conditions underpinning the housing finance ecosystem's growth trajectory in 2025-2026.</p>
+</div>
+
+<!-- ==================== PAGE 4: MACRO DEEP DIVE ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section I &mdash; Macroeconomic Foundations</span><span class="pn">04</span></div>
+  <h2>The Macroeconomic <span class="ac">Crucible</span></h2>
+  <p class="si">India's housing finance ecosystem is built on a foundation of systemic stability, aggressive monetary easing, and robust GDP growth — creating the most favorable credit environment in over a decade.</p>
+
+  <div class="kpi-row c4">
+    <div class="kpi"><div class="ic">📈</div><div class="vl">6.6–7.4%</div><div class="lb">GDP Growth FY26</div><div class="dt up">▲ IMF/RBI</div></div>
+    <div class="kpi"><div class="ic">🏦</div><div class="vl">5.25%</div><div class="lb">RBI Repo Rate</div><div class="dt up">▼ 125bps</div></div>
+    <div class="kpi"><div class="ic">🛡️</div><div class="vl">187%</div><div class="lb">Fin. Assets / GDP</div><div class="dt nt">FSAP</div></div>
+    <div class="kpi"><div class="ic">📊</div><div class="vl">44%</div><div class="lb">NBFI Credit Share</div><div class="dt up">▲ Growing</div></div>
+  </div>
+
+  <div class="g2">
+    <div class="cht">
+      <div class="cht-t">RBI Repo Rate Trajectory</div>
+      <div class="cht-s">125 bps cumulative easing cycle since early 2025</div>
+      <div class="cht-w" style="height:180px"><canvas id="c_repo"></canvas></div>
+    </div>
+    <div class="cht">
+      <div class="cht-t">India GDP Growth Rate (%)</div>
+      <div class="cht-s">Sustained expansion above 6%, moderating toward sustainable levels</div>
+      <div class="cht-w" style="height:180px"><canvas id="c_gdp"></canvas></div>
+    </div>
+  </div>
+
+  <p>The Reserve Bank of India successfully initiated a rate cut cycle in early 2025, bringing the key repo rate down from 6.50% to 5.25% by February 2026. This 125 basis points of cumulative easing has fundamentally altered the affordability matrix for Indian homebuyers and optimized the cost of capital for all lending institutions.</p>
+
+  <p>The International Monetary Fund projected real GDP growth at 6.6% for FY2025-26, moderating to 6.2% in FY2026-27 amid global geopolitical headwinds and external tariff pressures. The RBI's own estimates remain more optimistic at 7.4% for FY2025-26. This divergence reflects differing assumptions about the impact of US tariff policies and global supply chain disruptions on Indian exports and manufacturing.</p>
+
+  <h3>Systemic Stability Indicators</h3>
+  <table class="tb">
+    <thead><tr><th>Indicator</th><th>Data Point</th><th>Benchmark</th><th>Assessment</th></tr></thead>
+    <tbody>
+      <tr><td>RBI Repo Rate</td><td class="mn">5.25%</td><td>Pre-cut: 6.50%</td><td><span class="pill teal">Easing</span></td></tr>
+      <tr><td>GDP Growth (FY26)</td><td class="mn">6.6%–7.4%</td><td>FY25: 6.5%</td><td><span class="pill navy">Robust</span></td></tr>
+      <tr><td>Financial Assets / GDP</td><td class="mn">187%</td><td>2017: ~160%</td><td><span class="pill gold">Deepening</span></td></tr>
+      <tr><td>SCB Gross NPA</td><td class="mn">2.1%</td><td>Peak: 11.2% (2018)</td><td><span class="pill teal">Historic Low</span></td></tr>
+      <tr><td>Bank CRAR</td><td class="mn">>16.0%</td><td>Basel III: 11.5%</td><td><span class="pill teal">Well Above</span></td></tr>
+      <tr><td>CPI Inflation</td><td class="mn">~4.5%</td><td>RBI Target: 4±2%</td><td><span class="pill navy">On Target</span></td></tr>
+      <tr><td>NBFI Credit Share</td><td class="mn">44%</td><td>2017: ~32%</td><td><span class="pill gold">Rising</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="ins">
+    <p>The banking system's GNPA plummeted from a crisis peak of <strong>11.2% (March 2018)</strong> to <strong>2.1% (September 2025)</strong> — a dramatic 910 bps recovery over 7.5 years. Bank CRAR exceeds 16%, significantly above the 11.5% Basel III requirement. This unprecedented stability empowers banks to aggressively expand retail mortgage portfolios.</p>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 04</span></div>
+</div>
+
+<!-- ==================== PAGE 5: MACRO CONTINUED ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section I &mdash; Macroeconomic Foundations (Continued)</span><span class="pn">05</span></div>
+  <h2>Financial System <span class="ac">Architecture</span></h2>
+  <p class="si">The structural composition of India's financial system reveals the growing dominance of non-bank institutions and the interconnectedness risks they introduce.</p>
+
+  <div class="cht">
+    <div class="cht-t">SCB Gross NPA Ratio — Crisis to Recovery</div>
+    <div class="cht-s">The most dramatic balance sheet cleanup in Indian banking history</div>
+    <div class="cht-w" style="height:200px"><canvas id="c_npa"></canvas></div>
+  </div>
+
+  <div class="g2">
+    <div>
+      <h3>Financial Sector Composition</h3>
+      <p>India's total financial sector assets have reached an imposing 187% of GDP. Within this massive capital pool, Non-Banking Financial Institutions — particularly Housing Finance Companies — have grown at a pace significantly outstripping traditional commercial banking, now accounting for 44% of the financial system's overall credit delivery.</p>
+      <p>This rapid growth of non-banks has heightened financial interconnectedness. The IMF's Financial Sector Assessment Program (FSAP) 2025 update highlighted that while the Indian financial system has become markedly more resilient since the 2017 assessment, concentrated exposures of NBFCs and HFCs to wholesale funding mechanisms, real estate developers, and infrastructure projects could trigger systemic contagion if not stringently monitored.</p>
+
+      <div class="co warn">
+        <div class="ci">⚠️</div>
+        <p><strong>IMF FSAP Warning:</strong> The rapid growth of non-banks has heightened financial interconnectedness. Concentrated NBFC/HFC exposures to wholesale funding and real estate developers represent a latent systemic vulnerability requiring stringent central bank monitoring.</p>
+      </div>
+    </div>
+    <div>
+      <div class="cht">
+        <div class="cht-t">Credit Delivery Split</div>
+        <div class="cht-s">Banks vs Non-Banks — share of financial system credit</div>
+        <div class="cht-w" style="height:170px"><canvas id="c_credit_split"></canvas></div>
+      </div>
+
+      <div class="stat-block">
+        <div class="sb-title">Capital Adequacy Deep Dive</div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">SCB CRAR (Actual)</span><span class="bm-v">>16.0%</span></div><div class="bm-t"><div class="bm-f" style="width:84%;background:var(--teal)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">Basel III Requirement</span><span class="bm-v">11.5%</span></div><div class="bm-t"><div class="bm-f" style="width:60%;background:var(--ink-20)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">PSB Average CRAR</span><span class="bm-v">~14.5%</span></div><div class="bm-t"><div class="bm-f" style="width:76%;background:var(--navy)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">PVB Average CRAR</span><span class="bm-v">~18.0%</span></div><div class="bm-t"><div class="bm-f" style="width:94%;background:var(--gold)"></div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <h3>Rate Transmission Impact on Housing Affordability</h3>
+  <p>The 125 bps reduction in the repo rate translates into meaningful affordability gains for homebuyers. For a standard ₹30 lakh home loan over a 20-year tenure, every 25 bps rate cut reduces the monthly EMI by approximately ₹450-500, and the total interest outgo over the loan life by ₹1.0-1.2 lakh. The cumulative 125 bps cut therefore delivers an annual EMI saving of approximately ₹27,000 and a lifetime interest saving of ₹5-6 lakh — a powerful demand stimulus for the middle-income homebuyer.</p>
+
+  <div class="mcg">
+    <div class="mc"><div class="mc-v" style="color:var(--teal)">₹27K</div><div class="mc-l">Annual EMI Saving (₹30L Loan)</div></div>
+    <div class="mc"><div class="mc-v" style="color:var(--navy)">₹5-6L</div><div class="mc-l">Lifetime Interest Saving</div></div>
+    <div class="mc"><div class="mc-v" style="color:var(--gold)">125 bps</div><div class="mc-l">Cumulative Rate Easing</div></div>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 05</span></div>
+</div>
+
+<!-- ==================== PAGE 6: MARKET SIZING SECTION ==================== -->
+<div class="page section-page">
+  <div class="sp-num">Section II</div>
+  <h2>Market Sizing, Portfolio Dynamics<br>& Competitive Architectures</h2>
+  <p class="sp-desc">Dissecting the ₹35.6 lakh crore housing loan market — analyzing market shares, competitive dynamics, and the structural bifurcation between banks and HFCs.</p>
+</div>
+
+<!-- ==================== PAGE 7: MARKET DATA ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section II &mdash; Market Sizing & Dynamics</span><span class="pn">07</span></div>
+  <h2>Portfolio Scale & <span class="ac">Growth Dynamics</span></h2>
+  <p class="si">India faces a housing shortfall of 95 million units for lower-income groups — a demand-supply mismatch guaranteeing multi-decade credit runway.</p>
+
+  <div class="kpi-row c3">
+    <div class="kpi"><div class="ic">🏠</div><div class="vl">₹35.6L Cr</div><div class="lb">Total IHL Outstanding (Mar 25)</div><div class="dt up">▲ 11.7%</div></div>
+    <div class="kpi"><div class="ic">💰</div><div class="vl">₹8.67L Cr</div><div class="lb">FY25 Disbursements</div><div class="dt nt">~0.2%</div></div>
+    <div class="kpi"><div class="ic">🏗️</div><div class="vl">95M Units</div><div class="lb">Housing Deficit (EWS+LIG)</div><div class="dt dn">Critical</div></div>
+  </div>
+
+  <div class="g2">
+    <div class="cht">
+      <div class="cht-t">Individual Housing Loan Outstanding</div>
+      <div class="cht-s">Consistent double-digit growth in total outstanding loan book</div>
+      <div class="cht-w" style="height:190px"><canvas id="c_ihl"></canvas></div>
+    </div>
+    <div class="cht">
+      <div class="cht-t">Annual Disbursement Trend</div>
+      <div class="cht-s">Disbursement growth moderating while outstanding continues to compound</div>
+      <div class="cht-w" style="height:190px"><canvas id="c_disb"></canvas></div>
+    </div>
+  </div>
+
+  <h3>Housing Deficit Breakdown</h3>
+  <p>According to assessments by the Asian Development Bank and the Reserve Bank of India, India faces a severe housing shortfall of approximately 45 million units for Economically Weaker Sections (EWS) and an additional 50 million units for Low-Income Groups (LIG). These two demographics account for a staggering 95% of the nation's overall housing deficit, guaranteeing a persistent runway for credit expansion across the affordable housing spectrum.</p>
+
+  <div class="g2">
+    <div class="cht">
+      <div class="cht-t">Housing Deficit by Income Segment</div>
+      <div class="cht-s">EWS and LIG account for 95% of total deficit</div>
+      <div style="display:flex;align-items:center;gap:16px;padding:10px 0">
+        <div class="cht-w" style="height:160px;width:160px;flex-shrink:0"><canvas id="c_deficit"></canvas></div>
+        <div class="leg">
+          <div class="leg-i"><div class="leg-d" style="background:var(--navy)"></div>EWS — 45M units (47%)</div>
+          <div class="leg-i"><div class="leg-d" style="background:var(--teal)"></div>LIG — 50M units (48%)</div>
+          <div class="leg-i"><div class="leg-d" style="background:var(--gold)"></div>MIG/HIG — 5M units (5%)</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h4>Key Demand Drivers</h4>
+      <div class="bm"><div class="bm-h"><span class="bm-l">Urbanization Rate</span><span class="bm-v">~36%</span></div><div class="bm-t"><div class="bm-f" style="width:36%;background:var(--navy)"></div></div></div>
+      <div class="bm"><div class="bm-h"><span class="bm-l">Nuclear Family Formation</span><span class="bm-v">Rising</span></div><div class="bm-t"><div class="bm-f" style="width:65%;background:var(--teal)"></div></div></div>
+      <div class="bm"><div class="bm-h"><span class="bm-l">Median Age (Demographic Dividend)</span><span class="bm-v">28.4 yrs</span></div><div class="bm-t"><div class="bm-f" style="width:45%;background:var(--gold)"></div></div></div>
+      <div class="bm"><div class="bm-h"><span class="bm-l">Mortgage-to-GDP Ratio</span><span class="bm-v">~13%</span></div><div class="bm-t"><div class="bm-f" style="width:13%;background:var(--red)"></div></div></div>
+      <p class="small" style="margin-top:8px">India's mortgage-to-GDP ratio of ~13% remains far below the global average of 50-60%, indicating massive penetration headroom. Even within emerging markets, India trails China (~33%) and Malaysia (~35%) significantly.</p>
+    </div>
+  </div>
+
+  <div class="ins teal">
+    <p>India's mortgage penetration at <strong>~13% of GDP</strong> remains far below the global average of 50-60%. Combined with a housing deficit of <strong>95 million units</strong> and a median age of just 28.4 years, the structural demand runway extends well into the 2040s — making this one of the most compelling long-term credit growth stories globally.</p>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 07</span></div>
+</div>
+
+<!-- ==================== PAGE 8: COMPETITIVE ARCHITECTURE ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section II &mdash; Competitive Architecture</span><span class="pn">08</span></div>
+  <h2>The Market Share <span class="ac">Battle</span></h2>
+  <p class="si">A fierce competitive war unfolds between commercial banks and HFCs, driven by fundamentally different cost structures, target demographics, and strategic mandates.</p>
+
+  <div class="g2">
+    <div class="cht">
+      <div class="cht-t">Disbursement Market Share — FY2025</div>
+      <div class="cht-s">Banks command 77.8% combined; HFCs at 22.2%</div>
+      <div style="display:flex;align-items:center;gap:18px;padding:8px 0">
+        <div class="cht-w" style="height:170px;width:170px;flex-shrink:0"><canvas id="c_mktshare"></canvas></div>
+        <div class="leg">
+          <div class="leg-i"><div class="leg-d" style="background:var(--navy)"></div>PSBs — 44.4%</div>
+          <div class="leg-i"><div class="leg-d" style="background:var(--teal)"></div>PVBs — 33.4%</div>
+          <div class="leg-i"><div class="leg-d" style="background:var(--gold)"></div>HFCs — 22.2%</div>
+        </div>
+      </div>
+    </div>
+    <div class="cht">
+      <div class="cht-t">Sub-9% Interest Rate Portfolio Share</div>
+      <div class="cht-s">Banks' aggressive pricing captures prime salaried segment</div>
+      <div class="cht-w" style="height:180px"><canvas id="c_sub9"></canvas></div>
+    </div>
+  </div>
+
+  <h3>Institutional Competitive Matrix</h3>
+  <table class="tb">
+    <thead><tr><th>Category</th><th>Market Share</th><th>Core Target</th><th>Funding</th><th>Cost Advantage</th></tr></thead>
+    <tbody>
+      <tr><td><span class="pill navy">PSBs</span></td><td class="mn">44.4%</td><td>Prime Salaried, Tier 1/2</td><td>CASA Deposits</td><td>Lowest CoF (~4-5%)</td></tr>
+      <tr><td><span class="pill teal">PVBs</span></td><td class="mn">33.4%</td><td>Prime Salaried, HNW</td><td>CASA + Bonds</td><td>Low CoF (~5-6%)</td></tr>
+      <tr><td><span class="pill gold">HFCs</span></td><td class="mn">22.2%</td><td>Self-Employed, LIG/EWS</td><td>Bank TL + NCDs</td><td>Higher CoF (~7-8%)</td></tr>
+    </tbody>
+  </table>
+
+  <p>The competitive advantage of commercial banks lies predominantly in their access to low-cost Current Account Savings Account (CASA) deposits. As interest rates normalized between 2023 and early 2025, the cost of wholesale funds for HFCs rose sharply. Banks utilized this superior cost-of-funds advantage to aggressively capture the low-risk, prime salaried customer base. The share of sub-9% interest rate portfolios held by banks increased to over 60% by March 2025, up from roughly 45% in the previous year.</p>
+
+  <div class="co info">
+    <div class="ci">💡</div>
+    <p><strong>Structural Insight:</strong> Banks' CASA ratios of 40-45% give them a blended cost of funds 200-300 bps below HFCs that rely on wholesale borrowings. This makes the prime, urban salaried segment economically unviable for HFCs to compete in on price alone — forcing strategic differentiation.</p>
+  </div>
+
+  <h3>The CASA Cost Advantage — Visual Breakdown</h3>
+  <div class="wf">
+    <div class="wf-i"><div class="wf-l">PSB Blended CoF</div><div class="wf-t"><div class="wf-b" style="width:45%;background:var(--navy)">~4.5%</div></div></div>
+    <div class="wf-i"><div class="wf-l">PVB Blended CoF</div><div class="wf-t"><div class="wf-b" style="width:55%;background:var(--teal)">~5.5%</div></div></div>
+    <div class="wf-i"><div class="wf-l">Large HFC CoF</div><div class="wf-t"><div class="wf-b" style="width:70%;background:var(--gold)">~7.0%</div></div></div>
+    <div class="wf-i"><div class="wf-l">Small AHFC CoF</div><div class="wf-t"><div class="wf-b" style="width:85%;background:var(--red)">~8.5%</div></div></div>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 08</span></div>
+</div>
+
+<!-- ==================== PAGE 9: HFC STRATEGIC PIVOT ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section II &mdash; HFC Strategic Pivot</span><span class="pn">09</span></div>
+  <h2>The HFC <span class="gd">Strategic Pivot</span></h2>
+  <p class="si">Margin compression is forcing HFCs to structurally pivot toward higher-yield, higher-risk products — fundamentally reshaping their balance sheet composition.</p>
+
+  <div class="kpi-row c4">
+    <div class="kpi"><div class="ic">📊</div><div class="vl">₹9.3L Cr</div><div class="lb">HFC On-Book Portfolio</div><div class="dt up">▲ 16% YoY</div></div>
+    <div class="kpi"><div class="ic">🏠</div><div class="vl">59%</div><div class="lb">Home Loan AUM Share</div><div class="dt nt">Core</div></div>
+    <div class="kpi"><div class="ic">🔑</div><div class="vl">32%</div><div class="lb">LAP AUM Share</div><div class="dt up">▲ 27-29%</div></div>
+    <div class="kpi"><div class="ic">🏗️</div><div class="vl">9%</div><div class="lb">Wholesale / CF Share</div><div class="dt up">Revival</div></div>
+  </div>
+
+  <div class="g2">
+    <div class="cht">
+      <div class="cht-t">HFC AUM Composition & Growth Rates</div>
+      <div class="cht-s">LAP growing at 2x the pace of traditional home loans</div>
+      <div class="cht-w" style="height:200px"><canvas id="c_aum"></canvas></div>
+    </div>
+    <div>
+      <h3>Product Growth Comparison</h3>
+      <div class="wf" style="margin-top:14px">
+        <div class="wf-i"><div class="wf-l">Home Loans</div><div class="wf-t"><div class="wf-b" style="width:44%;background:var(--navy)">12–13%</div></div></div>
+        <div class="wf-i"><div class="wf-l">LAP</div><div class="wf-t"><div class="wf-b" style="width:93%;background:var(--teal)">27–29%</div></div></div>
+        <div class="wf-i"><div class="wf-l">Wholesale / CF</div><div class="wf-t"><div class="wf-b" style="width:60%;background:var(--gold)">Revival</div></div></div>
+      </div>
+
+      <h3>Profitability Impact</h3>
+      <div class="stat-block" style="margin-top:10px">
+        <div class="sb-title">Return on Managed Assets</div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">RoMA (FY25)</span><span class="bm-v">1.8–2.1%</span></div><div class="bm-t"><div class="bm-f" style="width:70%;background:var(--teal)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">Net Interest Margin</span><span class="bm-v">3.5–4.5%</span></div><div class="bm-t"><div class="bm-f" style="width:60%;background:var(--gold)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">Operating Expense Ratio</span><span class="bm-v">~2.0%</span></div><div class="bm-t"><div class="bm-f" style="width:40%;background:var(--navy)"></div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <p>The HFC on-book portfolio grew by roughly 16% year-on-year to ₹9.3 lakh crore by March 2025, and is projected to maintain a healthy 13-15% growth rate through FY2026. However, the composition reveals a profound strategic shift. Traditional home loans (59% of AUM) grow at a moderate 12-13%, while Loans Against Property (32% of AUM) are expanding at a blistering 27-29%. Wholesale lending — encompassing developer construction finance and lease rental discounting — has also seen significant revival.</p>
+
+  <div class="co warn">
+    <div class="ci">⚠️</div>
+    <p><strong>Second-Order Risk:</strong> The pivot to LAP and developer finance supports healthy RoMA at 1.8-2.1%, but simultaneously elevates the credit risk profile. As the IMF FSAP notes, concentration of NBFCs in commercial real estate and developer sectors represents a latent systemic vulnerability, heavily reliant on continuous completion and absorption of real estate inventory.</p>
+  </div>
+
+  <div class="ins">
+    <p>HFCs benefit from <strong>low operating expenses</strong> characteristic of wholesale lending models and optimized localized branches. The strategic challenge is balancing yield-seeking in LAP/CF segments against the elevated credit risk — a tightrope walk that defines <strong>HFC survival and profitability</strong> in the post-rate-cut era.</p>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 09</span></div>
+</div>
+
+<!-- ==================== PAGE 10: ASSET QUALITY SECTION ==================== -->
+<div class="page section-page">
+  <div class="sp-num">Section III</div>
+  <h2>Asset Quality, Credit Costs<br>& Risk Resiliency</h2>
+  <p class="sp-desc">Examining the remarkably robust asset quality across the sector, while flagging the latent risks embedded in rapidly expanding newer vintage portfolios.</p>
+</div>
+
+<!-- ==================== PAGE 11: ASSET QUALITY DATA ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section III &mdash; Asset Quality Deep Dive</span><span class="pn">11</span></div>
+  <h2>Credit Quality <span class="ac">Matrix</span></h2>
+  <p class="si">Despite aggressive expansion into non-core products, the housing finance sector's asset quality remains remarkably robust — underpinned by secured collateral and enhanced underwriting analytics.</p>
+
+  <div class="cht">
+    <div class="cht-t">Gross NPA Comparison Across Financial Segments</div>
+    <div class="cht-s">Housing remains one of the safest asset classes in the Indian financial system</div>
+    <div class="cht-w" style="height:210px"><canvas id="c_gnpa"></canvas></div>
+  </div>
+
+  <div class="g2">
+    <div>
+      <h3>Comprehensive Asset Quality Matrix</h3>
+      <table class="tb">
+        <thead><tr><th>Segment</th><th>GNPA</th><th>Date</th><th>Trend</th></tr></thead>
+        <tbody>
+          <tr><td>Bank Retail (incl. Housing)</td><td class="mn">1.2%</td><td>Mar 25</td><td><span class="pill teal">Stable</span></td></tr>
+          <tr><td>HFCs (Overall)</td><td class="mn">1.7–2.0%</td><td>Q1 FY26</td><td><span class="pill teal">↓ 40bps</span></td></tr>
+          <tr><td>Bank MSME Credit</td><td class="mn">3.6%</td><td>Mar 25</td><td><span class="pill navy">Improving</span></td></tr>
+          <tr><td>General NBFCs</td><td class="mn">4.4%+</td><td>Mar 22+</td><td><span class="pill red">Elevated</span></td></tr>
+          <tr><td>Unsecured Personal Loans</td><td class="mn">5-8%</td><td>FY25</td><td><span class="pill red">Stressed</span></td></tr>
+          <tr><td>Microfinance</td><td class="mn">8-12%</td><td>FY25</td><td><span class="pill red">High</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h3>MSME NPA Recovery Trajectory</h3>
+      <div class="cht" style="margin-top:0">
+        <div class="cht-w" style="height:160px"><canvas id="c_msme"></canvas></div>
+      </div>
+      <p class="small">Bank MSME GNPAs have declined secularly from 8.7% in March 2021 to 3.6% by March 2025, aided by government intervention schemes including ECLGS and CGFMU. This recovery further validates the resilience of secured lending to small enterprises.</p>
+    </div>
+  </div>
+
+  <h3>Risk Assessment by Product Segment</h3>
+  <div class="g2">
+    <div>
+      <table class="tb">
+        <thead><tr><th>Product</th><th>Risk Level</th><th>LGD Estimate</th><th>Collateral</th></tr></thead>
+        <tbody>
+          <tr><td>Prime Home Loans</td><td>
+            <div class="rm"><div class="rm-b f lo"></div><div class="rm-b"></div><div class="rm-b"></div><div class="rm-b"></div><div class="rm-b"></div></div>
+          </td><td class="mn">10-15%</td><td>Self-occupied residential</td></tr>
+          <tr><td>Affordable Housing</td><td>
+            <div class="rm"><div class="rm-b f lo"></div><div class="rm-b f lo"></div><div class="rm-b"></div><div class="rm-b"></div><div class="rm-b"></div></div>
+          </td><td class="mn">15-25%</td><td>Self-occupied, lower value</td></tr>
+          <tr><td>MSME LAP</td><td>
+            <div class="rm"><div class="rm-b f lo"></div><div class="rm-b f md"></div><div class="rm-b f md"></div><div class="rm-b"></div><div class="rm-b"></div></div>
+          </td><td class="mn">20-30%</td><td>Residential/commercial prop</td></tr>
+          <tr><td>Developer / CF</td><td>
+            <div class="rm"><div class="rm-b f md"></div><div class="rm-b f md"></div><div class="rm-b f hi"></div><div class="rm-b"></div><div class="rm-b"></div></div>
+          </td><td class="mn">35-50%</td><td>Under-construction project</td></tr>
+          <tr><td>Unsecured NBFC</td><td>
+            <div class="rm"><div class="rm-b f hi"></div><div class="rm-b f hi"></div><div class="rm-b f hi"></div><div class="rm-b f hi"></div><div class="rm-b"></div></div>
+          </td><td class="mn">70-90%</td><td>None</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <div class="ins dark" style="margin-top:0">
+        <p>Even in the higher-yield MSME LAP segment, ultimate <strong>Loss Given Default</strong> metrics remain contained because these loans are predominantly backed by <strong>self-occupied residential properties</strong>, compelling borrowers to prioritize repayment to avoid eviction — a powerful behavioral incentive unique to housing finance.</p>
+      </div>
+      <div class="co danger" style="margin-top:12px">
+        <div class="ci">🔴</div>
+        <p><strong>Seasoning Warning:</strong> The 30-40% CAGR in affordable/MSME portfolios (FY22-25) means a vast portion is untested by a full adverse cycle. Mortgage tenures of 15-20 years mean true asset quality will only be revealed as portfolios season over the next 3-5 years.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 11</span></div>
+</div>
+
+<!-- ==================== PAGE 12: CAPITAL MARKETS SECTION ==================== -->
+<div class="page section-page">
+  <div class="sp-num">Section IV</div>
+  <h2>Capital Markets, Liability Management<br>& the Securitization Renaissance</h2>
+  <p class="sp-desc">How HFCs are transforming their funding architecture — shifting from bank dependence to sophisticated capital market instruments and structured securitization.</p>
+</div>
+
+<!-- ==================== PAGE 13: CAPITAL MARKETS DATA ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section IV &mdash; Capital Markets & Funding</span><span class="pn">13</span></div>
+  <h2>Liability <span class="ac">Innovation</span></h2>
+  <p class="si">HFCs are aggressively diversifying from bank term loans to debt capital markets — enabling faster rate transmission and reducing systemic interconnectedness.</p>
+
+  <div class="kpi-row c3">
+    <div class="kpi"><div class="ic">📊</div><div class="vl">₹67,600 Cr</div><div class="lb">HFC Bond Issuance (9M FY25)</div><div class="dt up">▲ 47%</div></div>
+    <div class="kpi"><div class="ic">📈</div><div class="vl">₹30,600 Cr</div><div class="lb">Q1 FY26 Bond Issuance</div><div class="dt up">▲ 83% YoY</div></div>
+    <div class="kpi"><div class="ic">💹</div><div class="vl">37%</div><div class="lb">NCD Share of Funding Mix</div><div class="dt up">▲ Rising</div></div>
+  </div>
+
+  <div class="g2">
+    <div class="cht">
+      <div class="cht-t">HFC Funding Mix Evolution (%)</div>
+      <div class="cht-s">Structural shift from bank term loan dependence to bond market sophistication</div>
+      <div class="cht-w" style="height:200px"><canvas id="c_fundmix"></canvas></div>
+    </div>
+    <div class="cht">
+      <div class="cht-t">HFC Bond Issuance Volume (₹ Cr)</div>
+      <div class="cht-s">Accelerating capital market access with 83% YoY surge in Q1 FY26</div>
+      <div class="cht-w" style="height:200px"><canvas id="c_bonds"></canvas></div>
+    </div>
+  </div>
+
+  <p>Historically, Affordable Housing Finance Companies and mid-sized players relied predominantly on bank term loans, constituting nearly 59% of their funding mix. However, as the RBI progressively tightened risk weights on bank lending to NBFCs, HFCs were compelled to diversify aggressively toward debt capital markets.</p>
+
+  <h3>Strategic Rationale for the DCM Shift</h3>
+  <div class="steps">
+    <div class="step"><div class="s-num">01</div><div class="s-title">Faster Rate Transmission</div><div class="s-desc">Bond yields transmit repo cuts faster than sticky bank term loan repricing</div></div>
+    <div class="step"><div class="s-num">02</div><div class="s-title">Reduced Concentration</div><div class="s-desc">Diversifies away from single-source bank dependency</div></div>
+    <div class="step"><div class="s-num">03</div><div class="s-title">ALM Optimization</div><div class="s-desc">Longer-tenor bonds better match mortgage asset duration</div></div>
+    <div class="step"><div class="s-num">04</div><div class="s-title">Regulatory Compliance</div><div class="s-desc">RBI risk weight increases make bank borrowing more expensive</div></div>
+  </div>
+
+  <div class="co success">
+    <div class="ci">✅</div>
+    <p><strong>ALM Prudence:</strong> Commercial Paper funding remains structurally capped at 3-5% of total borrowings, reflecting prudent Asset-Liability Management. HFCs have consciously avoided the short-term liquidity mismatches that historically crippled the NBFC sector during the 2018 IL&FS crisis.</p>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 13</span></div>
+</div>
+
+<!-- ==================== PAGE 14: SECURITIZATION ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section IV &mdash; Securitization Renaissance</span><span class="pn">14</span></div>
+  <h2>The Securitization <span class="gd">Renaissance</span></h2>
+  <p class="si">Record volumes, structural sophistication, and the landmark RDCL launch are transforming India's mortgage-backed securities landscape.</p>
+
+  <div class="kpi-row c3">
+    <div class="kpi"><div class="ic">🔄</div><div class="vl">₹2.35L Cr</div><div class="lb">Total Securitization (FY25)</div><div class="dt up">▲ 23.7%</div></div>
+    <div class="kpi"><div class="ic">📈</div><div class="vl">45%</div><div class="lb">PTC Volume Growth YoY</div><div class="dt up">Surging</div></div>
+    <div class="kpi"><div class="ic">🏛️</div><div class="vl">₹1,000 Cr</div><div class="lb">First RDCL RMBS Issue</div><div class="dt up">Landmark</div></div>
+  </div>
+
+  <div class="cht">
+    <div class="cht-t">Securitization Volume Evolution — DA vs PTC (₹'000 Cr)</div>
+    <div class="cht-s">PTC volumes surging 45% YoY as sophisticated institutional investors seek tradable, yield-bearing paper</div>
+    <div class="cht-w" style="height:200px"><canvas id="c_secur"></canvas></div>
+  </div>
+
+  <h3>DA vs. PTC — Structural Comparison</h3>
+  <div class="cmp">
+    <div class="cmp-c navy">
+      <h4>Direct Assignment (DA)</h4>
+      <div class="cmp-i"><span>Structure</span><span>Bilateral loan sale</span></div>
+      <div class="cmp-i"><span>Primary Buyers</span><span>Public Sector Banks</span></div>
+      <div class="cmp-i"><span>Credit Enhancement</span><span>None (direct risk transfer)</span></div>
+      <div class="cmp-i"><span>Purpose</span><span>PSL target compliance</span></div>
+      <div class="cmp-i"><span>FY24 Volume</span><span class="mn">₹1.4L Cr</span></div>
+      <div class="cmp-i"><span>Trend</span><span>Stable / Mature</span></div>
+    </div>
+    <div class="cmp-c teal">
+      <h4>Pass-Through Certificates (PTC)</h4>
+      <div class="cmp-i"><span>Structure</span><span>SPV-issued tranched certs</span></div>
+      <div class="cmp-i"><span>Primary Buyers</span><span>MFs, AIFs, Foreign Banks</span></div>
+      <div class="cmp-i"><span>Credit Enhancement</span><span>Tranching + cash collateral</span></div>
+      <div class="cmp-i"><span>Growth</span><span class="mn" style="color:var(--teal)">▲ 45% YoY</span></div>
+      <div class="cmp-i"><span>Volume (FY25)</span><span class="mn">~₹90K Cr</span></div>
+      <div class="cmp-i"><span>Catalyst</span><span>FinTech API integration</span></div>
+    </div>
+  </div>
+
+  <h3>The RDCL: A Watershed Moment for Indian RMBS</h3>
+  <p>The most critical institutional development occurred in early FY2026 with the formal operationalization of the RMBS Development Company Limited (RDCL). Established by the National Housing Bank following RBI authorization, RDCL executed India's first standardized RMBS transaction — issuing ₹1,000 crore in AAA(SO) rated Pass-Through Certificates backed by LIC Housing Finance mortgages, with approximately 20-year final maturity.</p>
+
+  <div class="flow">
+    <div class="flow-box">HFC Originator<br><span class="small">Mortgage Pool</span></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-box highlight">RDCL SPV<br><span style="font-size:7pt;color:var(--gold-light)">Standardization</span></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-box">AAA(SO) PTCs<br><span class="small">Rated & Listed</span></div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-box">Pension/Insurance<br><span class="small">Long-term investors</span></div>
+  </div>
+
+  <div class="ins">
+    <p>RDCL creates a liquid, standardized, rated instrument for long-term institutional investors — <strong>pension funds, provident funds, and insurance companies</strong>. This fundamentally de-risks HFC balance sheets, allowing them to cycle capital efficiently and expand origination without breaching capital adequacy constraints. HFCs that master RMBS structuring will possess a <strong>definitive long-term competitive advantage</strong>.</p>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 14</span></div>
+</div>
+
+<!-- ==================== PAGE 15: REGULATORY SECTION ==================== -->
+<div class="page section-page">
+  <div class="sp-num">Section V</div>
+  <h2>Regulatory Evolution &<br>Co-Lending Architecture Overhaul</h2>
+  <p class="sp-desc">The comprehensive 2025 RBI Co-Lending Directions redefine partnership frameworks, mandating stringent risk retention and eliminating discretionary asset selection.</p>
+</div>
+
+<!-- ==================== PAGE 16: REGULATORY DATA ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section V &mdash; Regulatory Overhaul</span><span class="pn">16</span></div>
+  <h2>The Co-Lending <span class="ac">Revolution</span></h2>
+  <p class="si">The RBI's 2025 Co-Lending Directions, effective January 1, 2026, fundamentally restructure how banks and HFCs partner — eliminating discretionary cherry-picking and mandating meaningful risk retention.</p>
+
+  <h3>Old vs. New Framework — Critical Changes</h3>
+  <div class="cmp">
+    <div class="cmp-c navy">
+      <h4>Pre-2026 Framework</h4>
+      <div class="cmp-i"><span>CLM-1</span><span>Algorithmic, pre-committed</span></div>
+      <div class="cmp-i"><span>CLM-2</span><span>Discretionary cherry-picking</span></div>
+      <div class="cmp-i"><span>Scope</span><span>PSL loans only</span></div>
+      <div class="cmp-i"><span>Risk Retention</span><span>No minimum mandate</span></div>
+      <div class="cmp-i"><span>DLG Limit</span><span>Unregulated</span></div>
+      <div class="cmp-i"><span>Loan Purchase</span><span>Minimal controls</span></div>
+    </div>
+    <div class="cmp-c teal">
+      <h4>New 2025 Directives (Jan 1, 2026)</h4>
+      <div class="cmp-i"><span>Model</span><span>CLM-1 only (non-discretionary)</span></div>
+      <div class="cmp-i"><span>CLM-2</span><span style="color:var(--red);font-weight:700">ELIMINATED</span></div>
+      <div class="cmp-i"><span>Scope</span><span style="color:var(--teal);font-weight:600">All loan types (universal)</span></div>
+      <div class="cmp-i"><span>Risk Retention</span><span class="mn" style="color:var(--teal)">Min. 10%</span></div>
+      <div class="cmp-i"><span>DLG Limit</span><span class="mn">5% of outstanding</span></div>
+      <div class="cmp-i"><span>Loan Purchase</span><span>Strict TLE compliance</span></div>
+    </div>
+  </div>
+
+  <div class="g2" style="margin-top:16px">
+    <div>
+      <h3>Key Regulatory Provisions</h3>
+      <h4>1. Elimination of CLM-2</h4>
+      <p>The discretionary model allowing banks to reject individual loans post-origination has been definitively eliminated. Any selective loan purchase must now comply with the stricter Master Direction on Transfer of Loan Exposures, mandating minimum holding periods.</p>
+      <h4>2. Universal Scope</h4>
+      <p>Co-lending now extends beyond Priority Sector Lending to encompass all loan forms, establishing it as a universal banking tool for all regulated entities.</p>
+      <h4>3. Mandatory Skin-in-the-Game</h4>
+      <p>Every co-lending partner must retain a minimum 10% risk share on their balance sheet. HFC originators can no longer act as frictionless, risk-free sourcing agents for larger banks.</p>
+      <h4>4. Default Loss Guarantee</h4>
+      <p>Originators are now permitted to provide a DLG up to 5% of outstanding loans, structurally aligning risk appetite between the capital-providing bank and the sourcing HFC.</p>
+    </div>
+    <div>
+      <div class="ins" style="margin-top:0">
+        <p>The <strong>10% mandatory risk retention</strong> is transformative — it forces HFCs to optimize equity capital allocation carefully rather than relying purely on off-book AUM growth. This constraint rewards <strong>capital-efficient operators</strong> with strong equity bases and penalizes leveraged, asset-light models.</p>
+      </div>
+
+      <h3 style="margin-top:16px">Compliance Investment Required</h3>
+      <div class="stat-block">
+        <div class="sb-title">Operational Upgrades Needed</div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">API Integration</span><span class="bm-v">High</span></div><div class="bm-t"><div class="bm-f" style="width:90%;background:var(--red)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">Automated Rule Engines</span><span class="bm-v">High</span></div><div class="bm-t"><div class="bm-f" style="width:85%;background:var(--red)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">Real-time Reconciliation</span><span class="bm-v">Medium</span></div><div class="bm-t"><div class="bm-f" style="width:65%;background:var(--gold)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">Reporting Infrastructure</span><span class="bm-v">Medium</span></div><div class="bm-t"><div class="bm-f" style="width:55%;background:var(--gold)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">Capital Allocation Models</span><span class="bm-v">Critical</span></div><div class="bm-t"><div class="bm-f" style="width:95%;background:var(--navy)"></div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 16</span></div>
+</div>
+
+<!-- ==================== PAGE 17: SOVEREIGN FISCAL SECTION ==================== -->
+<div class="page section-page">
+  <div class="sp-num">Section VI</div>
+  <h2>Sovereign Fiscal Policy,<br>PMAY & Taxation Architecture</h2>
+  <p class="sp-desc">Massive budgetary commitments, chronic execution gaps, and the erosion of middle-class tax incentives — the complex fiscal landscape shaping housing demand.</p>
+</div>
+
+<!-- ==================== PAGE 18: PMAY & FISCAL ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section VI &mdash; PMAY-U 2.0 & Budget Analysis</span><span class="pn">18</span></div>
+  <h2>PMAY-Urban 2.0: <span class="ac">Ambition vs Execution</span></h2>
+  <p class="si">The government's flagship housing scheme receives a massive 52% budget increase, but chronic underutilization and bureaucratic friction threaten delivery.</p>
+
+  <div class="kpi-row c4">
+    <div class="kpi"><div class="ic">💵</div><div class="vl">₹96,777 Cr</div><div class="lb">MoHUA Budget FY26</div><div class="dt up">▲ 52%</div></div>
+    <div class="kpi"><div class="ic">🏘️</div><div class="vl">1 Crore</div><div class="lb">Target Urban Families</div><div class="dt nt">5-Year</div></div>
+    <div class="kpi"><div class="ic">📉</div><div class="vl">41%</div><div class="lb">FY25 Budget Shortfall</div><div class="dt dn">Execution Risk</div></div>
+    <div class="kpi"><div class="ic">🏡</div><div class="vl">3.70 Cr</div><div class="lb">Rural Homes Delivered</div><div class="dt up">11 Years</div></div>
+  </div>
+
+  <h3>Interest Subsidy Scheme Parameters</h3>
+  <table class="tb">
+    <thead><tr><th>Parameter</th><th>Specification</th><th>Context</th></tr></thead>
+    <tbody>
+      <tr><td>Maximum Subsidy</td><td class="mn">Up to ₹1.80 Lakh</td><td>Direct upfront interest subsidy</td></tr>
+      <tr><td>Maximum Loan</td><td class="mn">₹25 Lakh</td><td>Eligible home loan cap</td></tr>
+      <tr><td>Maximum Property Value</td><td class="mn">₹35 Lakh</td><td>Total property value ceiling</td></tr>
+      <tr><td>Target Demographics</td><td>EWS, LIG, MIG</td><td>Income up to ₹9 Lakh per annum</td></tr>
+      <tr><td>Retention Period</td><td class="mn">5 Years</td><td>Mandatory from first disbursal</td></tr>
+    </tbody>
+  </table>
+
+  <div class="g2">
+    <div>
+      <h3>The Execution Crisis</h3>
+      <p>Despite massive allocations, actual revenue expenditure for MoHUA saw a 41% shortfall versus initial budget estimates in FY2024-25, driven by a 55% underutilization of PMAY-Urban funds.</p>
+      <p>CAG performance audits revealed severe inefficiencies: in Chhattisgarh, of 2.49 lakh subsidy claims submitted, only 37,374 were approved by Central Nodal Agencies (HUDCO, NHB, SBI) — a mere 15% approval rate with massive unexplained backlogs.</p>
+
+      <div class="cht" style="margin-top:10px">
+        <div class="cht-t">Budget vs Actual Expenditure</div>
+        <div class="cht-s">Chronic absorption failure undermines fiscal intent</div>
+        <div class="cht-w" style="height:150px"><canvas id="c_pmay"></canvas></div>
+      </div>
+    </div>
+    <div>
+      <h3>PMAY-Grameen: Rural Success Story</h3>
+      <div class="stat-block" style="margin-top:8px">
+        <div class="sb-title">Rural Delivery Metrics</div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">Homes Delivered (11 years)</span><span class="bm-v">3.70 Crore</span></div><div class="bm-t"><div class="bm-f" style="width:80%;background:var(--teal)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">Budget Growth (Since FY17)</span><span class="bm-v">+266%</span></div><div class="bm-t"><div class="bm-f" style="width:90%;background:var(--navy)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">FY27 Budget</span><span class="bm-v">~₹55,000 Cr</span></div><div class="bm-t"><div class="bm-f" style="width:75%;background:var(--gold)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">NHB AHF Refinance (FY25)</span><span class="bm-v">₹5,791 Cr</span></div><div class="bm-t"><div class="bm-f" style="width:55%;background:var(--teal)"></div></div></div>
+      </div>
+
+      <div class="co warn" style="margin-top:12px">
+        <div class="ci">⚠️</div>
+        <p><strong>Dual Benefit Fraud:</strong> CAG audits uncovered instances of beneficiaries exploiting loopholes to claim subsidies across different scheme verticals — indicating failure in digital de-duplication processes on the CLSS Awas Portal.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 18</span></div>
+</div>
+
+<!-- ==================== PAGE 19: TAX ARCHITECTURE ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section VI &mdash; Tax Architecture & Middle-Class Impact</span><span class="pn">19</span></div>
+  <h2>The Tax <span class="gd">Conundrum</span></h2>
+  <p class="si">Stagnant deduction limits and the aggressive push toward the New Tax Regime threaten to stifle organic middle-class mortgage demand.</p>
+
+  <h3>Erosion of Tax Shields — 12 Years of Stagnation</h3>
+  <table class="tb">
+    <thead><tr><th>Deduction</th><th>Current Limit</th><th>Unchanged Since</th><th>Real Value Erosion</th><th>New Regime Status</th></tr></thead>
+    <tbody>
+      <tr><td>Section 24(b) — Interest</td><td class="mn">₹2.00 Lakh</td><td class="mn">2014</td><td class="mn" style="color:var(--red)">~70%</td><td><span class="pill red">Not Available</span></td></tr>
+      <tr><td>Section 80C — Principal</td><td class="mn">₹1.50 Lakh</td><td class="mn">2014</td><td class="mn" style="color:var(--red)">~70%</td><td><span class="pill red">Not Available</span></td></tr>
+      <tr><td>Section 80EEA — First-time</td><td class="mn">₹1.50 Lakh</td><td>—</td><td>—</td><td><span class="pill red">Lapsed</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="g2" style="margin-top:14px">
+    <div>
+      <h3>New Tax Regime Impact</h3>
+      <p>The government's aggressive legislative push toward the New Tax Regime creates a fundamental tension for the housing finance industry. While offering lower baseline slab rates, the New Regime explicitly strips away Section 24(b) and Section 80C deductions for self-occupied properties.</p>
+      <p>As more taxpayers are defaulted into the New Tax Regime, the organic, tax-driven incentive for debt-financed homeownership diminishes. Industry lobbied for Section 24(b) increase to ₹5 lakh — arguing that a 30% bracket taxpayer would save ₹90,000 annually — but the government maintained status quo in Budget 2026.</p>
+
+      <div class="cht">
+        <div class="cht-t">Tax Benefit: Old vs New Regime</div>
+        <div class="cht-s">Annual tax saving potential on ₹30L home loan (30% bracket)</div>
+        <div class="cht-w" style="height:160px"><canvas id="c_tax"></canvas></div>
+      </div>
+    </div>
+    <div>
+      <h3>The Real Value Erosion Problem</h3>
+      <p>With cumulative inflation of nearly 70% since 2014, the ₹2 lakh Section 24(b) limit today has the purchasing power equivalent of approximately ₹1.18 lakh in 2014 rupees. Meanwhile, average property prices in major metro areas have increased 60-80% over the same period.</p>
+
+      <div class="ins dark">
+        <p>Without integration of mortgage deductions into the New Tax Regime, HFCs face an <strong>artificial ceiling on prime mortgage growth</strong> among the salaried middle class. The tax architecture is creating a <strong>structural disincentive</strong> for the very demographic that should be driving housing demand.</p>
+      </div>
+
+      <div class="mcg" style="margin-top:14px">
+        <div class="mc"><div class="mc-v" style="color:var(--red)">₹90K</div><div class="mc-l">Lost Annual Saving (if ₹5L limit)</div></div>
+        <div class="mc"><div class="mc-v" style="color:var(--navy)">70%</div><div class="mc-l">Real Value Erosion Since 2014</div></div>
+        <div class="mc"><div class="mc-v" style="color:var(--gold)">0</div><div class="mc-l">Deductions in New Regime</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 19</span></div>
+</div>
+
+<!-- ==================== PAGE 20: ESG SECTION ==================== -->
+<div class="page section-page">
+  <div class="sp-num">Section VII</div>
+  <h2>Sustainable Housing Finance<br>& ESG Integration</h2>
+  <p class="sp-desc">Climate-aligned credit is transitioning from CSR niche to core underwriting parameter — driven by NHB incentives, multilateral conditionalities, and evolving disclosure mandates.</p>
+</div>
+
+<!-- ==================== PAGE 21: ESG DEEP DIVE ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section VII &mdash; Green Finance & ESG</span><span class="pn">21</span></div>
+  <h2>The Green Finance <span class="ac">Imperative</span></h2>
+  <p class="si">NHB's SUNREF programme, ADB conditionalities, and SEBI's BRSR mandate are converging to create a new paradigm where climate performance directly impacts capital access and margin economics.</p>
+
+  <div class="g2">
+    <div>
+      <h3>NHB SUNREF Programme</h3>
+      <p>The National Housing Bank acts as vanguard for the green transition through its SUNREF Affordable Green Housing programme, supported by French development capital. SUNREF provides a targeted 25 basis point concession on refinance rates for loans toward green-certified housing.</p>
+
+      <h4>Qualifying Certifications</h4>
+      <table class="tb">
+        <thead><tr><th>Certification</th><th>Required Rating</th><th>Body</th></tr></thead>
+        <tbody>
+          <tr><td>GRIHA</td><td class="mn">4 or 5 Star</td><td>TERI/ADaRSH</td></tr>
+          <tr><td>IGBC</td><td class="mn">Gold or Platinum</td><td>CII-IGBC</td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:14px">Multilateral Capital Flows</h3>
+      <div class="wf">
+        <div class="wf-i"><div class="wf-l">ADB → Vastu HF</div><div class="wf-t"><div class="wf-b" style="width:85%;background:var(--teal)">$70M Senior Secured</div></div></div>
+        <div class="wf-i"><div class="wf-l">ADB → IIFL HF</div><div class="wf-t"><div class="wf-b" style="width:12%;background:var(--navy)">$1M TA</div></div></div>
+      </div>
+      <p class="small">ADB's $70M Vastu loan mandates 15% allocation to first-time women borrowers, demonstrating how multilateral capital is becoming inherently conditional upon strict ESG compliance.</p>
+    </div>
+    <div>
+      <h3>ESG Reporting Landscape</h3>
+      <div class="stat-block" style="margin-top:8px">
+        <div class="sb-title">BRSR vs Global Standards</div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">SEBI BRSR Coverage</span><span class="bm-v">Foundational</span></div><div class="bm-t"><div class="bm-f" style="width:50%;background:var(--gold)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">ISSB Alignment</span><span class="bm-v">Gaps Remain</span></div><div class="bm-t"><div class="bm-f" style="width:30%;background:var(--red)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">TCFD Stress Testing</span><span class="bm-v">Nascent</span></div><div class="bm-t"><div class="bm-f" style="width:20%;background:var(--red)"></div></div></div>
+        <div class="bm"><div class="bm-h"><span class="bm-l">Climate Transition Readiness</span><span class="bm-v">Developing</span></div><div class="bm-t"><div class="bm-f" style="width:35%;background:var(--gold)"></div></div></div>
+      </div>
+
+      <div class="co warn" style="margin-top:14px">
+        <div class="ci">📋</div>
+        <p><strong>IEEFA Assessment:</strong> Current BRSR framework lacks the granularity required by global standards like ISSB. It fails to fully evaluate climate-transition readiness or provide decision-useful data for investors assessing capital allocation toward green assets.</p>
+      </div>
+
+      <div class="ins teal" style="margin-top:14px">
+        <p>The 25 bps SUNREF concession directly offsets the <strong>"green premium"</strong> — higher initial CapEx for sustainable materials, solar integration, and energy-efficient designs — making eco-friendly housing viable even for <strong>EWS and LIG demographics</strong>.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 21</span></div>
+</div>
+
+<!-- ==================== PAGE 22: DIGITAL & PROPTECH SECTION ==================== -->
+<div class="page section-page">
+  <div class="sp-num">Section VIII</div>
+  <h2>Digital Transformation,<br>PropTech & Institutionalization</h2>
+  <p class="sp-desc">Legacy paper-heavy operations give way to AI-driven underwriting, alternative credit scoring, and the broader institutionalization of Indian real estate.</p>
+</div>
+
+<!-- ==================== PAGE 23: DIGITAL DEEP DIVE ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section VIII &mdash; Digital & PropTech Revolution</span><span class="pn">23</span></div>
+  <h2>The Digital <span class="ac">Paradigm Shift</span></h2>
+  <p class="si">From paper-heavy documentation to AI-driven instant approvals — the operational mechanics of housing finance are being revolutionized by PropTech integration.</p>
+
+  <h3>The "Phygital" Model</h3>
+  <p>The industry consensus favors a hybrid approach combining rapid digital processing for underwriting, fraud detection, and due diligence with empathetic human touchpoints for advisory, legal verification, and disbursal phases. Given the emotional magnitude, cultural significance, and financial weight of real estate transactions in India, pure end-to-end digital models face practical limitations.</p>
+
+  <div class="tl">
+    <div class="tl-i"><div class="tl-y">Now Operational</div><div class="tl-t"><strong>AI-driven eligibility & alternative credit scoring</strong> — Automated Valuation Models (AVMs), GST return analysis, digital payment history assessment, enabling safe penetration into the self-employed and informal demographics</div></div>
+    <div class="tl-i"><div class="tl-y">Scaling (2025-26)</div><div class="tl-t"><strong>PropTech integration into customer journey</strong> — EMI calculators, e-KYC protocols, and AI eligibility approvals embedded directly in property portal browsing experience</div></div>
+    <div class="tl-i"><div class="tl-y">Emerging (2027-28)</div><div class="tl-t"><strong>Blockchain-based land records</strong> — Smart contracts for tamper-proof property registrations, drastically reducing collateral fraud and title disputes</div></div>
+    <div class="tl-i"><div class="tl-y">Future Vision (2030+)</div><div class="tl-t"><strong>Full digital mortgage ecosystem</strong> — End-to-end digital processing with real-time property valuation, instant credit decisioning, and tokenized property registrations</div></div>
+  </div>
+
+  <h3>Real Estate Institutionalization Metrics</h3>
+  <div class="kpi-row c4">
+    <div class="kpi"><div class="ic">🏗️</div><div class="vl">~8%</div><div class="lb">RE Sector / GDP</div><div class="dt nt">Major</div></div>
+    <div class="kpi"><div class="ic">📈</div><div class="vl">₹624 Bn</div><div class="lb">RE IPOs Since 2010</div><div class="dt up">3.5x</div></div>
+    <div class="kpi"><div class="ic">🏢</div><div class="vl">10%</div><div class="lb">Current REIT Penetration</div><div class="dt up">Growing</div></div>
+    <div class="kpi"><div class="ic">🏠</div><div class="vl">50K+</div><div class="lb">SWAMIH Homes Delivered</div><div class="dt up">Stalled Homes</div></div>
+  </div>
+
+  <div class="g2">
+    <div>
+      <h3>REIT Growth Trajectory</h3>
+      <div class="cht">
+        <div class="cht-t">REIT Market Penetration Projection</div>
+        <div class="cht-s">From 10% to 40-50% of real estate market cap by 2047</div>
+        <div class="cht-w" style="height:160px"><canvas id="c_reit"></canvas></div>
+      </div>
+    </div>
+    <div>
+      <h3>Institutionalization Impact on HFCs</h3>
+      <p>The formalization of real estate — via RERA compliance, REIT proliferation, and public market capital absorption — significantly lowers the structural risks associated with construction and developer finance. Developers are now accountable to public shareholders, RERA timelines, and institutional investors.</p>
+
+      <div class="ins" style="margin-top:12px">
+        <p>Real estate IPOs in 2024 raised <strong>3.5x the capital of 2010</strong>. Combined with SWAMIH Fund delivering <strong>50,000+ stalled homes</strong> and RERA filtering out undercapitalized builders, the developer risk that historically plagued HFC balance sheets is being systematically reduced.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 23</span></div>
+</div>
+
+<!-- ==================== PAGE 24: STRATEGIC IMPERATIVES SECTION ==================== -->
+<div class="page section-page">
+  <div class="sp-num">Section IX</div>
+  <h2>Strategic Imperatives<br>& Final Outlook</h2>
+  <p class="sp-desc">Four structural realities that will define the future of Indian housing finance — and the strategic responses they demand from every market participant.</p>
+</div>
+
+<!-- ==================== PAGE 25: IMPERATIVES ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section IX &mdash; Strategic Imperatives</span><span class="pn">25</span></div>
+  <h2>Four Structural <span class="ac">Imperatives</span></h2>
+  <p class="si">The Indian housing finance industry stands at a definitive inflection point. The era of regulatory arbitrage has ended — replaced by four critical imperatives that will separate winners from laggards.</p>
+
+  <div class="nbox">
+    <div class="nb" data-num="01" style="border-left:3px solid var(--navy)">
+      <div class="nb-tag" style="color:var(--navy)">Imperative 01</div>
+      <div class="nb-title">Competitive Bifurcation</div>
+      <p>A permanent structural split exists between commercial banks and HFCs. Banks with their insurmountable CASA-driven cost-of-funds advantage will maintain monopolistic control over low-risk, prime salaried urban markets. HFCs must accept and optimize their role as agile specialists, dominating self-employed, affordable, and Tier 3/4 geographic segments through PropTech efficiency and hyper-localized, data-driven underwriting.</p>
+    </div>
+    <div class="nb" data-num="02" style="border-left:3px solid var(--teal)">
+      <div class="nb-tag" style="color:var(--teal)">Imperative 02</div>
+      <div class="nb-title">Liability Optimization</div>
+      <p>As systemic guardrails mandate tighter capital retention (10% skin-in-game), HFCs can no longer operate as infinite, asset-light originators. They must master liability management. RDCL and PTCs provide critical secondary market liquidity. HFCs that successfully structure, rate, and offload standardized RMBS pools to pension and insurance funds will possess a definitive long-term competitive advantage.</p>
+    </div>
+    <div class="nb" data-num="03" style="border-left:3px solid var(--gold)">
+      <div class="nb-tag" style="color:var(--gold)">Imperative 03</div>
+      <div class="nb-title">Climate-Aligned Credit</div>
+      <p>Sustainable finance is transitioning from CSR niche into core underwriting parameter. NHB's 25 bps SUNREF concession and strict ADB conditionalities create tangible margin benefits. HFCs that preemptively adopt ISSB-aligned climate disclosures and mandate IGBC/GRIHA certifications for developer networks will attract premium foreign capital and insulate against regulatory transition risks.</p>
+    </div>
+    <div class="nb" data-num="04" style="border-left:3px solid var(--red)">
+      <div class="nb-tag" style="color:var(--red)">Imperative 04</div>
+      <div class="nb-title">Fiscal Architecture Navigation</div>
+      <p>PMAY-U 2.0 provides critical affordable segment liquidity but faces 41% execution gaps. The government's pivot toward the New Tax Regime strips mortgage deductions, threatening organic middle-class demand. The industry must prepare for a post-incentive landscape where tax benefits no longer act as the primary psychological driver for mortgage acquisition.</p>
+    </div>
+  </div>
+
+  <div class="pullquote">
+    <p>Survival and profitability for HFCs dictate ruthless operational efficiency — utilizing PropTech to minimize origination costs and adopting hyper-localized, data-driven underwriting models to manage the inherent risks of the informal sector.</p>
+    <div class="attr">— Strategic Assessment</div>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 25</span></div>
+</div>
+
+<!-- ==================== PAGE 26: FINAL OUTLOOK ==================== -->
+<div class="page inner">
+  <div class="ph"><span class="sl">Section IX &mdash; Final Outlook & Projections</span><span class="pn">26</span></div>
+  <h2>Growth Trajectory & <span class="ac">Final Assessment</span></h2>
+  <p class="si">Multi-year projections based on the convergence of macroeconomic tailwinds, regulatory constraints, and structural demand drivers.</p>
+
+  <div class="cht">
+    <div class="cht-t">Sector Growth Trajectory — Key Projections</div>
+    <div class="cht-s">IHL outstanding and HFC AUM multi-year forecast based on current macro and regulatory trajectory</div>
+    <div class="cht-w" style="height:210px"><canvas id="c_outlook"></canvas></div>
+  </div>
+
+  <h3>Comprehensive Risk-Opportunity Matrix</h3>
+  <table class="tb">
+    <thead><tr><th>Factor</th><th>Nature</th><th>Impact</th><th>Probability</th><th>Timeframe</th></tr></thead>
+    <tbody>
+      <tr><td>Sustained rate easing cycle</td><td><span class="pill teal">Tailwind</span></td><td>High</td><td>High</td><td>FY26-27</td></tr>
+      <tr><td>95M housing unit deficit</td><td><span class="pill teal">Tailwind</span></td><td>Very High</td><td>Structural</td><td>2025-2045</td></tr>
+      <tr><td>RDCL / RMBS market development</td><td><span class="pill teal">Tailwind</span></td><td>High</td><td>Medium-High</td><td>FY26-28</td></tr>
+      <tr><td>Portfolio seasoning stress</td><td><span class="pill red">Risk</span></td><td>Medium-High</td><td>Medium</td><td>FY27-30</td></tr>
+      <tr><td>New Tax Regime demand erosion</td><td><span class="pill red">Risk</span></td><td>Medium</td><td>High</td><td>FY26+</td></tr>
+      <tr><td>Global geopolitical / tariff shock</td><td><span class="pill red">Risk</span></td><td>Medium</td><td>Medium</td><td>Ongoing</td></tr>
+      <tr><td>PMAY execution failure</td><td><span class="pill gold">Mixed</span></td><td>Medium</td><td>High</td><td>FY26-28</td></tr>
+      <tr><td>ESG capital access premium</td><td><span class="pill teal">Tailwind</span></td><td>Medium</td><td>Rising</td><td>FY27+</td></tr>
+      <tr><td>Co-lending capital constraints</td><td><span class="pill gold">Mixed</span></td><td>Medium</td><td>Certain</td><td>FY26+</td></tr>
+    </tbody>
+  </table>
+
+  <div style="background:var(--navy);color:#fff;border-radius:8px;padding:24px 28px;margin-top:18px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:6.5pt;letter-spacing:3.5px;color:var(--gold-light);margin-bottom:8px">FINAL ASSESSMENT</div>
+    <p style="font-family:'Cormorant Garamond',serif;font-size:14pt;line-height:1.55;color:#fff;margin:0">
+      The resilience of the Indian housing finance sector is deeply embedded in the nation's demographic dividend, rapid urbanization, and the unyielding cultural premium placed on homeownership. By marrying stringent regulatory compliance with deep capital market innovation, digital agility, and climate-conscious underwriting, the industry is unequivocally positioned to serve as a primary engine for India's ascent to a high-income, developed economy over the next two decades.
+    </p>
+  </div>
+
+  <div class="pf"><span>Indian Housing Finance Industry — Comprehensive Report 2026</span><span>Page 26</span></div>
+</div>
+
+<!-- ============================== SCRIPTS ============================== -->
+<script>
+const F='Outfit',M='IBM Plex Mono';
+Chart.defaults.font.family=F;Chart.defaults.font.size=9;Chart.defaults.color='#646d82';
+Chart.defaults.plugins.legend.display=false;Chart.defaults.animation=false;
+const N='#0a2463',T='#0d7377',G='#b8860b',R='#c0392b',S='#a0a7b8',GR='#22c55e',BG='#f0f2f5';
+
+// Repo Rate
+new Chart(document.getElementById('c_repo'),{type:'line',data:{labels:['Mar 24','Jun 24','Sep 24','Dec 24','Feb 25','Jun 25','Oct 25','Feb 26'],datasets:[{data:[6.50,6.50,6.50,6.50,6.25,6.00,5.50,5.25],borderColor:N,backgroundColor:'rgba(10,36,99,.07)',fill:true,tension:.3,pointRadius:4,pointBackgroundColor:N,borderWidth:2.5}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{min:4.5,max:7,ticks:{callback:v=>v+'%'},grid:{color:BG}},x:{grid:{display:false}}}}});
+
+// GDP
+new Chart(document.getElementById('c_gdp'),{type:'bar',data:{labels:['FY22','FY23','FY24','FY25','FY26E','FY27E'],datasets:[{data:[8.7,7.2,8.2,6.5,7.0,6.2],backgroundColor:[T,T,T,T,N,N],borderRadius:4,barPercentage:.6}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{min:4,max:10,ticks:{callback:v=>v+'%'},grid:{color:BG}},x:{grid:{display:false}}}}});
+
+// NPA
+new Chart(document.getElementById('c_npa'),{type:'bar',data:{labels:['Mar 18','Mar 19','Mar 20','Mar 21','Mar 22','Mar 23','Mar 24','Sep 25'],datasets:[{data:[11.2,9.3,8.2,7.5,5.9,3.9,2.7,2.1],backgroundColor:ctx=>{const v=ctx.raw;return v>8?R:v>5?G:GR},borderRadius:4,barPercentage:.6}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{ticks:{callback:v=>v+'%'},grid:{color:BG}},x:{grid:{display:false}}}}});
+
+// Credit Split
+new Chart(document.getElementById('c_credit_split'),{type:'doughnut',data:{labels:['Banks (56%)','NBFIs (44%)'],datasets:[{data:[56,44],backgroundColor:[N,G],borderWidth:0}]},options:{responsive:true,maintainAspectRatio:false,cutout:'60%',plugins:{legend:{display:true,position:'bottom',labels:{boxWidth:10,font:{size:8}}}}}});
+
+// IHL Outstanding
+new Chart(document.getElementById('c_ihl'),{type:'line',data:{labels:['FY21','FY22','FY23','FY24','FY25'],datasets:[{data:[21.5,25.3,28.7,31.9,35.6],borderColor:N,backgroundColor:'rgba(10,36,99,.06)',fill:true,tension:.3,pointRadius:5,pointBackgroundColor:N,borderWidth:2.5}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{ticks:{callback:v=>'₹'+v+'L Cr'},grid:{color:BG}},x:{grid:{display:false}}}}});
+
+// Disbursements
+new Chart(document.getElementById('c_disb'),{type:'bar',data:{labels:['FY21','FY22','FY23','FY24','FY25'],datasets:[{data:[5.8,7.2,8.0,8.65,8.67],backgroundColor:T,borderRadius:4,barPercentage:.6}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{ticks:{callback:v=>'₹'+v+'L Cr'},grid:{color:BG}},x:{grid:{display:false}}}}});
+
+// Deficit
+new Chart(document.getElementById('c_deficit'),{type:'doughnut',data:{labels:['EWS','LIG','MIG/HIG'],datasets:[{data:[45,50,5],backgroundColor:[N,T,G],borderWidth:0}]},options:{responsive:true,maintainAspectRatio:false,cutout:'58%',plugins:{legend:{display:false}}}});
+
+// Market Share
+new Chart(document.getElementById('c_mktshare'),{type:'doughnut',data:{labels:['PSBs','PVBs','HFCs'],datasets:[{data:[44.4,33.4,22.2],backgroundColor:[N,T,G],borderWidth:0}]},options:{responsive:true,maintainAspectRatio:false,cutout:'58%',plugins:{legend:{display:false}}}});
+
+// Sub-9%
+new Chart(document.getElementById('c_sub9'),{type:'bar',data:{labels:['FY24','FY25'],datasets:[{label:'Sub-9% Portfolio Share',data:[45,60],backgroundColor:[S,N],borderRadius:4,barPercentage:.5}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{min:0,max:80,ticks:{callback:v=>v+'%'},grid:{color:BG}},x:{grid:{display:false}}},plugins:{legend:{display:true,position:'top',labels:{boxWidth:10,font:{size:8}}}}}});
+
+// AUM
+new Chart(document.getElementById('c_aum'),{type:'bar',data:{labels:['Home Loans','LAP','Wholesale/CF'],datasets:[{label:'AUM Share %',data:[59,32,9],backgroundColor:N,borderRadius:3,barPercentage:.45},{label:'Growth %',data:[13,28,18],backgroundColor:G,borderRadius:3,barPercentage:.45}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:true,position:'top',labels:{boxWidth:10,font:{size:8}}}},scales:{y:{ticks:{callback:v=>v+'%'},grid:{color:BG}},x:{grid:{display:false}}}}});
+
+// GNPA Comparison
+new Chart(document.getElementById('c_gnpa'),{type:'bar',data:{labels:['Bank Retail\n(incl. Housing)','HFCs','Bank MSME','General NBFCs','Unsecured\nPersonal','Microfinance'],datasets:[{data:[1.2,1.85,3.6,4.4,6.5,10],backgroundColor:[GR,N,G,'#f59e0b',R,'#7f1d1d'],borderRadius:5,barPercentage:.55}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,scales:{x:{ticks:{callback:v=>v+'%'},grid:{color:BG},max:12},y:{grid:{display:false}}}}});
+
+// MSME
+new Chart(document.getElementById('c_msme'),{type:'line',data:{labels:['Mar 21','Mar 22','Mar 23','Mar 24','Mar 25'],datasets:[{data:[8.7,7.2,5.2,4.3,3.6],borderColor:T,backgroundColor:'rgba(13,115,119,.08)',fill:true,tension:.3,pointRadius:4,pointBackgroundColor:T,borderWidth:2.5}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{min:2,max:10,ticks:{callback:v=>v+'%'},grid:{color:BG}},x:{grid:{display:false}}}}});
+
+// Funding Mix
+new Chart(document.getElementById('c_fundmix'),{type:'bar',data:{labels:['FY22','FY23','FY24','FY25(9M)','Q1 FY26'],datasets:[{label:'Bank Term Loans',data:[65,62,59,52,48],backgroundColor:S,borderRadius:2},{label:'NCDs/Bonds',data:[26,28,31,37,40],backgroundColor:N,borderRadius:2},{label:'CP & Others',data:[9,10,10,11,12],backgroundColor:G,borderRadius:2}]},options:{responsive:true,maintainAspectRatio:false,scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,max:100,ticks:{callback:v=>v+'%'},grid:{color:BG}}},plugins:{legend:{display:true,position:'top',labels:{boxWidth:10,font:{size:7}}}}}});
+
+// Bonds
+new Chart(document.getElementById('c_bonds'),{type:'bar',data:{labels:['FY23','FY24','FY25(9M)','Q1 FY26'],datasets:[{data:[38000,46100,67600,30600],backgroundColor:[S,N,N,T],borderRadius:4,barPercentage:.6}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{ticks:{callback:v=>'₹'+(v/1000)+'K Cr'},grid:{color:BG}},x:{grid:{display:false}}}}});
+
+// Securitization
+new Chart(document.getElementById('c_secur'),{type:'bar',data:{labels:['FY21','FY22','FY23','FY24','FY25'],datasets:[{label:'DA',data:[85,95,120,140,145],backgroundColor:S,borderRadius:2},{label:'PTC',data:[25,35,50,62,90],backgroundColor:T,borderRadius:2}]},options:{responsive:true,maintainAspectRatio:false,scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,ticks:{callback:v=>'₹'+v+'K Cr'},grid:{color:BG}}},plugins:{legend:{display:true,position:'top',labels:{boxWidth:10,font:{size:7}}}}}});
+
+// PMAY Budget
+new Chart(document.getElementById('c_pmay'),{type:'bar',data:{labels:['FY23','FY24','FY25'],datasets:[{label:'Budget Estimate',data:[80000,85000,96777],backgroundColor:N,borderRadius:3,barPercentage:.4},{label:'Actual Spend',data:[65000,58000,57000],backgroundColor:'#f59e0b',borderRadius:3,barPercentage:.4}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{ticks:{callback:v=>'₹'+(v/1000)+'K Cr'},grid:{color:BG}},x:{grid:{display:false}}},plugins:{legend:{display:true,position:'top',labels:{boxWidth:10,font:{size:7}}}}}});
+
+// Tax Comparison
+new Chart(document.getElementById('c_tax'),{type:'bar',data:{labels:['Old Regime\n(Current Limits)','Old Regime\n(If ₹5L Limit)','New Tax Regime'],datasets:[{label:'Annual Tax Saving',data:[60000,150000,0],backgroundColor:[N,T,S],borderRadius:4,barPercentage:.55}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{ticks:{callback:v=>'₹'+(v/1000)+'K'},grid:{color:BG}},x:{grid:{display:false}}},plugins:{legend:{display:true,position:'top',labels:{boxWidth:10,font:{size:7}}}}}});
+
+// REIT
+new Chart(document.getElementById('c_reit'),{type:'line',data:{labels:['2020','2025','2030E','2035E','2040E','2047E'],datasets:[{data:[5,10,18,26,35,45],borderColor:T,backgroundColor:'rgba(13,115,119,.08)',fill:true,tension:.3,pointRadius:5,pointBackgroundColor:T,borderWidth:2.5}]},options:{responsive:true,maintainAspectRatio:false,scales:{y:{min:0,max:50,ticks:{callback:v=>v+'%'},grid:{color:BG}},x:{grid:{display:false}}}}});
+
+// Outlook
+new Chart(document.getElementById('c_outlook'),{type:'line',data:{labels:['FY23','FY24','FY25','FY26E','FY27E','FY28E','FY29E'],datasets:[{label:'IHL Outstanding (₹L Cr)',data:[28.7,31.9,35.6,39.8,44.2,49.0,54.5],borderColor:N,backgroundColor:'rgba(10,36,99,.05)',fill:true,tension:.3,pointRadius:5,pointBackgroundColor:N,borderWidth:2.5,yAxisID:'y'},{label:'HFC AUM (₹L Cr)',data:[7.0,8.0,9.3,10.6,12.1,13.8,15.7],borderColor:G,backgroundColor:'rgba(184,134,11,.05)',fill:true,tension:.3,pointRadius:5,pointBackgroundColor:G,borderWidth:2.5,yAxisID:'y1'}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:true,position:'top',labels:{boxWidth:10,font:{size:8}}}},scales:{y:{position:'left',ticks:{callback:v=>'₹'+v+'L Cr'},grid:{color:BG}},y1:{position:'right',ticks:{callback:v=>'₹'+v+'L Cr'},grid:{display:false}},x:{grid:{display:false}}}}});
+</script>
+</body>
+</html>
